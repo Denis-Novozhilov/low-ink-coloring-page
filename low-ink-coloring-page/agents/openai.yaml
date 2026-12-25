@@ -1,0 +1,15 @@
+interface:
+  display_name: Low-Ink Coloring Page
+  short_description: Тонкие серые линии и цветная штриховка
+  default_prompt: 'Примени $low-ink-coloring-page: сохрани композицию, цифры и палитры,
+    сделай контуры тонкими серыми, тёмные заливки замени серой штриховкой, а цветные
+    — редкой штриховкой исходного цвета на белом фоне.'
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
